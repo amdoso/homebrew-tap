@@ -5,20 +5,20 @@
 class Ami < Formula
   desc "Amdoso CLI — Zero-annotation AST API contract scanner & uploader"
   homepage "https://amdoso.com"
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/amdoso/ami/releases/download/v0.1.0/ami_0.1.0_darwin_amd64.tar.gz"
-      sha256 "df0bbc701069f0d5a0a06216f9da94c4d9b401ff6c54d22c6fa0ea3417efbd47"
+      url "https://github.com/amdoso/ami/releases/download/v0.1.1/ami_0.1.1_darwin_amd64.tar.gz"
+      sha256 "782b751ab83b1432fee6037c4137694cbc6568061d904ca62e04481e8e28185f"
 
       define_method(:install) do
         bin.install "ami"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/amdoso/ami/releases/download/v0.1.0/ami_0.1.0_darwin_arm64.tar.gz"
-      sha256 "ac3464485c647ca30c5d4182342d2261de2398b622ecb0c1be2fc4e37a586e40"
+      url "https://github.com/amdoso/ami/releases/download/v0.1.1/ami_0.1.1_darwin_arm64.tar.gz"
+      sha256 "d10b5c17469dfdaa3901a893981effdc66329799970915de795be428531ca011"
 
       define_method(:install) do
         bin.install "ami"
@@ -28,15 +28,15 @@ class Ami < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/amdoso/ami/releases/download/v0.1.0/ami_0.1.0_linux_amd64.tar.gz"
-      sha256 "01c197013f442761f5286185c3e6a6750c7940c69664706cbb93ecf2e6eac47d"
+      url "https://github.com/amdoso/ami/releases/download/v0.1.1/ami_0.1.1_linux_amd64.tar.gz"
+      sha256 "9a32d26bbcbbdbd32f4046000b7259481bf8f7df501f47aa57cb81647b33d425"
       define_method(:install) do
         bin.install "ami"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/amdoso/ami/releases/download/v0.1.0/ami_0.1.0_linux_arm64.tar.gz"
-      sha256 "96d14ed9ebd283e39d6fb9c62031046dae3459f48f74def51df73466c8a9926f"
+      url "https://github.com/amdoso/ami/releases/download/v0.1.1/ami_0.1.1_linux_arm64.tar.gz"
+      sha256 "367c73917d76bb6f04e48f916e9dc4b1ec9e510ef7ac64776b0f0487eab4222c"
       define_method(:install) do
         bin.install "ami"
       end
